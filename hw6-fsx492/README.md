@@ -1,9 +1,7 @@
 # FSX492
 
 Group Members
-- member1 (email1)
-- member2 (email2)
-- member3 (email3)
+- Hamza Oksuz (moksuz@stevens.edu)
 
 Additional features implemented:
 
